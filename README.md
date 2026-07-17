@@ -1,6 +1,6 @@
 # Hi, I'm Alok Sah! 👋
 
-### 🚀 Full Stack Developer
+### 🚀 Mern Stack Developer
 Building scalable web applications with modern technologies.
 
 
